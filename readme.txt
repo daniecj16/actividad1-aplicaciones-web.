@@ -1,1 +1,1 @@
-URL del repositorio: https://github.com/daniejc16/actividad1-aplicaciones-web
+URL del repositorio: https://github.com/daniecj16/actividad1-aplicaciones-web.
